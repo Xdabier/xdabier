@@ -1,5 +1,5 @@
 <a href="https://badii.studio">
-  <img src="assets/hero.svg" alt="Badii Boutar, senior full-stack developer: I take over your live product. Audited, fixed, shipping. A black bear drawn in animated ASCII art, next to the headline." width="100%">
+  <img src="assets/hero.svg" alt="Badii Boutar, senior developer. One job, one price, in days: a first version, a feature or an audit, from $995. A black bear drawn in animated ASCII art, next to the headline." width="100%">
 </a>
 
 <p>
@@ -10,9 +10,9 @@
 
 ### Hi, I'm Badii Boutar.
 
-Senior full-stack developer, freelance, 7+ years. I run **[badii.studio](https://badii.studio)**: I take over live products that someone else built, and keep them shipping.
+Senior developer, 7+ years. I work under my own name at **[badii.studio](https://badii.studio)**.
 
-I work alone, so the person you talk to is the person who does the work. I use Claude Code every day, I read every line before it ships, and I answer for it.
+Your team could build what it needs. Everyone who could is busy with the work you are paid for. So the job waits. I take that one job, and it is done this week.
 
 ```txt
 $ whoami
@@ -21,35 +21,39 @@ studio    badii.studio
 based     Tunisia · CET (UTC+1)
 online    09:00 to 20:00 CET
 overlap   full EU day · US East Coast mornings
-stack     whatever your product runs on
-recently  NestJS · Node/TypeScript · PostgreSQL · Prisma · Supabase · Angular · React/Next.js · Stripe
+stack     Next.js · React · Angular · Node
+recently  NestJS · TypeScript · PostgreSQL · Prisma · Supabase · Stripe
 ```
 
-### When founders hire me
+### The one job
 
-- **Your developer left.** I read the code, write down what is there and keep it shipping. [What to do in the first 48 hours](https://badii.studio/developer-left)
-- **Your agency handed it off.** You get one person who stays, in your repo. [How a takeover works](https://badii.studio/project-takeover)
-- **Your AI-built app is stuck at 80%.** I finish it and make it safe for real users. [AI app rescue](https://badii.studio/ai-app-rescue)
-- **Your stack got old.** I migrate it in steps while the product stays live.
-- **You need one more senior developer.** I pick up tickets on your board.
+- **A first version.** For a new product: a small proof of concept or MVP in 3 working days, ready to put in front of your first users.
+- **A feature.** The one that has been on the list for two months.
+- **An audit.** I read the code and tell you what I found, ranked by risk.
 
-### Check me before you hire me
+### How it works
 
-- One person, real name. [LinkedIn](https://www.linkedin.com/in/badii-studio/)
-- On camera the same day, if you ask.
-- Read my code: The Merchant Engine below is open source.
-- Your repo and your accounts. You own everything from day one.
-- [Ten checks for any remote developer](https://badii.studio/how-to-vet-a-remote-developer), including me.
+1. **Tell me the job.** One job with a name and an end. A link to the product helps.
+2. **Get a fixed price.** You hear it in our first conversation, and you can say yes or no the same day.
+3. **Get it in your repo.** Done in days. Your developers review it before it goes live.
 
-### Three prices, published
+### Why hand it to me
+
+- **One job, one price.** A fixed price from a public list. You know the cost before any work starts.
+- **I look before I quote.** I check your product first and tell you what I found. For a new client I can do one small sample for free, so you judge me on your own product and not on a CV.
+- **It is yours.** Your repo, your hosting, your domain. Carry on with me, with your team, or alone.
+- **I review everything before it ships.** I use Claude Code every day, and I answer for what goes out.
+
+Latest job: [reallybeyond.com](https://reallybeyond.com/), live one week after the first commit.
+
+### Prices, published
 
 ```txt
-01   14-day Trial     $995            one time, 14 days
-02   Limited plan     $1,995 / month  one task at a time, 2 to 3 working days per day of work
-03   Full plan        $4,995 / month  worked on every working day, a call when you need one
+01   A fixed job      from $995            one job, priced in the first conversation
+02   Monthly plan     from $1,995 / month  a senior developer on demand for your tickets
 ```
 
-The Trial is an audit first: findings ranked by risk in the first 5 business days, then I fix what fits in the 14 days. If the audit doesn't find at least 5 concrete, actionable issues, the Trial is free. Full details on **[badii.studio/pricing](https://badii.studio/pricing)**.
+Pause or cancel a plan anytime. Full details on **[badii.studio/pricing](https://badii.studio/pricing)**. To start, **[tell me the job](https://badii.studio/#job)**.
 
 <br>
 
@@ -65,13 +69,13 @@ The Trial is an audit first: findings ranked by risk in the first 5 business day
   <a href="https://badii.studio/themerchantengine"><img src="https://img.shields.io/badge/Set_up_for_you-E8E4DF?style=for-the-badge" alt="The Merchant Engine set up for you"></a>
 </p>
 
-Want it running without the setup? I launch it, migrate your Shopify or WooCommerce store and run it for you, on the same monthly plans.
+Want it running without the setup? I launch it, migrate your Shopify or WooCommerce store and run it for you, on a monthly plan.
 
 **[NCDSS](https://github.com/Xdabier/ncdss)** is my open-source triage and decision support app for emergency rooms: ABCDE triage, NEWS, GCS and qSOFA scores, and AI analysis that runs offline on a local model. Electron, React and SQLite. MIT licensed.
 
 ### Writing
 
-For founders with a product and no developer:
+For founders and teams with a product to look after:
 
 - [How do you take over a software project from another developer?](https://badii.studio/project-takeover)
 - [What should you do when your only developer leaves?](https://badii.studio/developer-left)
