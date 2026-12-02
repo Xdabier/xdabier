@@ -1,5 +1,5 @@
 <a href="https://badii.studio">
-  <img src="assets/hero.svg" alt="Badii Boutar, senior developer. One job, one price, in days: a first version, a feature or an audit, from $995. A black bear drawn in animated ASCII art, next to the headline." width="100%">
+  <img src="assets/hero.svg" alt="Badii Boutar, senior developer. One job, one price, in days: a first version, a feature or an audit. A black bear drawn in animated ASCII art, next to the headline." width="100%">
 </a>
 
 <p>
@@ -34,26 +34,21 @@ recently  NestJS · TypeScript · PostgreSQL · Prisma · Supabase · Stripe
 ### How it works
 
 1. **Tell me the job.** One job with a name and an end. A link to the product helps.
-2. **Get a fixed price.** You hear it in our first conversation, and you can say yes or no the same day.
+2. **Get a fixed price.** You hear it on a 30 min call, and you can say yes or no the same day.
 3. **Get it in your repo.** Done in days. Your developers review it before it goes live.
 
 ### Why hand it to me
 
-- **One job, one price.** A fixed price from a public list. You know the cost before any work starts.
+- **One job, one price.** A fixed price, agreed on a 30 min call. You know the cost before any work starts.
 - **I look before I quote.** I check your product first and tell you what I found. For a new client I can do one small sample for free, so you judge me on your own product and not on a CV.
 - **It is yours.** Your repo, your hosting, your domain. Carry on with me, with your team, or alone.
 - **I review everything before it ships.** I use Claude Code every day, and I answer for what goes out.
 
 Latest job: [reallybeyond.com](https://reallybeyond.com/), live one week after the first commit.
 
-### Prices, published
+### Start with a 30 min call
 
-```txt
-01   A fixed job      from $995            one job, priced in the first conversation
-02   Monthly plan     from $1,995 / month  a senior developer on demand for your tickets
-```
-
-Pause or cancel a plan anytime. Full details on **[badii.studio/pricing](https://badii.studio/pricing)**. To start, **[tell me the job](https://badii.studio/#job)**.
+Tell me the job and I give you a fixed price, before any work starts. **[Book a 30 min call](https://calendly.com/badii-studio)**.
 
 <br>
 
@@ -69,7 +64,7 @@ Pause or cancel a plan anytime. Full details on **[badii.studio/pricing](https:/
   <a href="https://badii.studio/themerchantengine"><img src="https://img.shields.io/badge/Set_up_for_you-E8E4DF?style=for-the-badge" alt="The Merchant Engine set up for you"></a>
 </p>
 
-Want it running without the setup? I launch it, migrate your Shopify or WooCommerce store and run it for you, on a monthly plan.
+Want it running without the setup? I launch it, migrate your Shopify or WooCommerce store and run it for you, each as a fixed-price job.
 
 **[NCDSS](https://github.com/Xdabier/ncdss)** is my open-source triage and decision support app for emergency rooms: ABCDE triage, NEWS, GCS and qSOFA scores, and AI analysis that runs offline on a local model. Electron, React and SQLite. MIT licensed.
 
